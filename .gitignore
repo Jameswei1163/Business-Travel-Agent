@@ -45,7 +45,7 @@ data/preferences/*.json
 .DS_Store
 Thumbs.db
 
-# 本地大模型（4.4GB，按 文档和视频/如何运行.md 第 5 步自行下载）
+# 本地大模型（4.4GB，按 文档/如何运行.md 第 5 步自行下载）
 data/models/
 
 # pi-durable 运行时数据（SQLite checkpoint，自动生成）

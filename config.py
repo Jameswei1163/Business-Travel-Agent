@@ -49,7 +49,7 @@ POSTGRES_CONFIG = {
 
 # pi-durable 服务（Node，M6/M8）启动时的模型环境变量取值也来自这里：
 #   AIGC_API_KEY = LLM_CONFIG 的 api_key；INTENT_MODEL/SKILL_MODEL = LLM_CONFIG 的 model_name
-# （见 文档和视频/如何运行.md 第 6 步：AIGC_APP_ID=<config.py 里的值>）
+# （见 文档/如何运行.md 第 6 步：AIGC_API_KEY 使用同一模型密钥）
 # pi-durable 服务（Node，M6）：skill 调度图/checkpoint/恢复由 durable 承载
 # enabled=0 或 pi-durable 不可用时，Python 走本地 dispatcher 路径（功能等价降级）
 PI_DURABLE_CONFIG = {
